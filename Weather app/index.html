@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather - know about the Weather around you</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="weather-container">
+      <h1>Weather App</h1>
+      <div class="searchBox">
+        <input
+          type="text"
+          id="city-input"
+          placeholder="Enter your city name....."
+        />
+        <button id="search-btn">Search</button>
+      </div>
+    </div>
+
+    <div class="weather-info hidden">
+      <h2 id="city name"></h2>
+      <img src="weather-icon.webp" id="w img" />
+      <p id="temperature"></p>
+      <p id="condition"></p>
+      <p id="humidity"></p>
+      <p id="wind"></p>
+    </div>
+    <p class="error hidden" id="error-msg">⚠️ City not found!</p>
+    <script src="script.js"></script>
+  </body>
+</html>
